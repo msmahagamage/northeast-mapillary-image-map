@@ -1,0 +1,79 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "tile_id": "14/4796/6175",
+        "status": "unresolved",
+        "meaning": "unknown; not verified empty",
+        "reason": "HTTP 200 zero-byte body after bounded retries",
+        "last_retry_utc": "2026-11-24T21:01:02.204169+00:00"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.619140625,
+              40.44694705960049
+            ],
+            [
+              -74.59716796875,
+              40.44694705960049
+            ],
+            [
+              -74.59716796875,
+              40.46366632458767
+            ],
+            [
+              -74.619140625,
+              40.46366632458767
+            ],
+            [
+              -74.619140625,
+              40.44694705960049
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "tile_id": "14/4939/6078",
+        "status": "unresolved",
+        "meaning": "unknown; not verified empty",
+        "reason": "HTTP 200 zero-byte body after bounded retries",
+        "last_retry_utc": "2026-11-24T21:09:04.336719+00:00"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -71.47705078125,
+              42.04929263868684
+            ],
+            [
+              -71.455078125,
+              42.04929263868684
+            ],
+            [
+              -71.455078125,
+              42.06560675405716
+            ],
+            [
+              -71.47705078125,
+              42.06560675405716
+            ],
+            [
+              -71.47705078125,
+              42.04929263868684
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

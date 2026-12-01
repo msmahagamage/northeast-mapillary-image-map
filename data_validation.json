@@ -1,0 +1,29 @@
+{
+  "all_image_ids_encoded": true,
+  "source_image_count": 139281651,
+  "encoded_image_count": 139281651,
+  "image_tiles": 45850,
+  "sequence_tiles": 45738,
+  "overview_layers": 248,
+  "tile_bytes": 2639182584,
+  "annual_counts_match_notebook_05": true,
+  "state_counts_match_notebook_05": true,
+  "panoramic_counts_match_notebook_05": true,
+  "sampled_tile_roundtrips": {
+    "images": {
+      "tiles_decoded": 10,
+      "features_verified": 8146
+    },
+    "sequences": {
+      "tiles_decoded": 10,
+      "features_verified": 445
+    }
+  },
+  "initial_image_id_attribute_coordinate_roundtrip": 20000,
+  "sequence_features": 3427905,
+  "subpixel_sequence_features": 80092,
+  "source_sequence_components": 3507997,
+  "image_preparation_manifest_sha256": "572a9968c218f3e2a1d2ac700849efcb42f228db42a5c03cb589a258779c15a6",
+  "sequence_stage_manifest_sha256": "d99e9f3b603466e250a40e83bfefce75d229aacddef4f73ef9618003a95d2e90",
+  "all_source_ids_canonical_uint64": true
+}

@@ -1,0 +1,5 @@
+.cache/
+qa/
+__pycache__/
+*.exe
+*.pdb

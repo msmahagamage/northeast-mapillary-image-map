@@ -1,0 +1,8 @@
+numpy
+pandas
+geopandas
+shapely
+pyarrow
+duckdb
+mapbox-vector-tile
+Pillow
