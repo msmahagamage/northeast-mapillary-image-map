@@ -16,3 +16,5 @@
 .sequence-overview-image{position:absolute;pointer-events:none;image-rendering:pixelated;opacity:.86}.maplibregl-canvas-container{overflow:hidden}
 .maplibregl-canvas-container{position:absolute;inset:0}
 @media(max-width:850px){.map-key{bottom:125px}}
+
+#show-images{width:100%;border:0;margin-top:14px}#show-images:disabled{opacity:.5;cursor:default}

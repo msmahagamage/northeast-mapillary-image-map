@@ -12,7 +12,7 @@ An interactive public map of 139,281,651 retained Mapillary image IDs in Connect
 
 
 
-Choose a state, capture year and image type. At the regional scale, a purple raster overview represents the retained sequence geometry. Zoom to level 14 or closer to see individual image points and detailed sequence lines. Points are neither sampled nor clustered. Layer switches let users inspect image points and lines separately. Click an individual point for its image ID, capture date and Mapillary link, or a line for its sequence ID and feature capture date. Two unresolved download-tile areas are marked as unknown.
+Choose a state, capture year and image type, then click **Show image locations** to jump directly to a matching image location. At the regional scale, a purple raster overview represents the retained sequence geometry. Zoom to level 14 or closer to see individual image points and detailed sequence lines. Points are neither sampled nor clustered. Layer switches let users inspect image points and lines separately. Click an individual point for its image ID, capture date and Mapillary link, or a line for its sequence ID and feature capture date. Two unresolved download-tile areas are marked as unknown.
 
 
 
@@ -58,3 +58,5 @@ Run `python tools/serve_preview.py --port 8899` for a local preview. The website
 
 Display precision: 80,092 extremely short state-clipped sequence components collapse to a single display coordinate at the chosen tile precision and are not drawn as lines. This is a rendering limitation; the research sequence files remain unchanged. All 139,281,651 image records remain in the detailed tiles.
 
+
+The navigation button uses one verified destination for each of the 210 nonempty state/year/type groups. These destinations only control the map camera; all individual image records remain in the detailed tiles.
