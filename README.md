@@ -12,7 +12,7 @@ An interactive public map of 139,281,651 retained Mapillary image IDs in Connect
 
 
 
-Choose a state, capture year and image type, then click **Show image locations** to jump directly to a matching image location. At the regional scale, a purple raster overview represents the retained sequence geometry. Zoom to level 14 or closer to see individual image points and detailed sequence lines. Points are neither sampled nor clustered. Layer switches let users inspect image points and lines separately. Click an individual point for its image ID, capture date and Mapillary link, or a line for its sequence ID and feature capture date. Two unresolved download-tile areas are marked as unknown.
+Image locations are visible from the initial regional view. Choose a state, capture year and image type to filter them. Green and orange image-presence pixels are drawn from all 139,281,651 image locations; overlapping locations share display pixels at overview scales. No lines or filled areas are interpolated between image locations. A separate purple overview represents sequence geometry. Zoom to level 14 or closer to select individual image points and detailed sequence lines, or use **Zoom to individual images**. Points are neither sampled nor clustered. Layer switches let users inspect image points and lines separately. Click an individual point for its image ID, capture date and Mapillary link, or a line for its sequence ID and feature capture date. Two unresolved download-tile areas are marked as unknown.
 
 
 
@@ -60,3 +60,5 @@ Display precision: 80,092 extremely short state-clipped sequence components coll
 
 
 The navigation button uses one verified destination for each of the 210 nonempty state/year/type groups. These destinations only control the map camera; all individual image records remain in the detailed tiles.
+
+Rebuild the 4,096-pixel image-presence overviews with `python tools/build_image_overviews.py`. The builder verifies that it processes every retained image record and creates state/year/type layers. These are display overviews, not density maps or estimates of continuous street coverage.

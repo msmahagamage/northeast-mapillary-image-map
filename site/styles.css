@@ -18,3 +18,5 @@
 @media(max-width:850px){.map-key{bottom:125px}}
 
 #show-images{width:100%;border:0;margin-top:14px}#show-images:disabled{opacity:.5;cursor:default}
+
+.image-overview-image{opacity:1}
