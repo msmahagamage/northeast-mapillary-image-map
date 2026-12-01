@@ -1,5 +1,7 @@
 # Northeast Image Atlas
 
+**Live web map:** [Open the Northeast Image Atlas](https://msmahagamage.github.io/northeast-mapillary-image-map/)
+
 
 
 An interactive public map of 139,281,651 retained Mapillary image IDs in Connecticut, Maine, Massachusetts, New Hampshire, New Jersey, New York, Pennsylvania, Rhode Island and Vermont. The capture window is January 1, 2014, through November 20, 2026, inclusive UTC.
